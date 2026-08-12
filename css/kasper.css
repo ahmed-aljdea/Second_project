@@ -7,7 +7,10 @@
     padding: 0;
     }
 html {scroll-behavior: smooth;}
-body {font-family: "Open Sans", sans-serif;}
+body {
+    font-family: "Open Sans", sans-serif;
+background-color: black;
+}
 ul{list-style: none;}
 .container {
     padding-left: 15px;
@@ -34,3 +37,13 @@ ul{list-style: none;}
     }
 }
  /**end Global Rules */
+ /* *Start header */
+    header {
+    }
+    header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative
+    }
+ /* *End header */
