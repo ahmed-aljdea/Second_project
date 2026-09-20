@@ -699,3 +699,36 @@ color: var(--section-color);
         top: -11px;
 }
  /* *End skills */
+ /* *Start quote */
+.quote {
+        padding-top: var(--section-padding);
+        padding-bottom: var(--section-padding);
+        background-image: url(../images/quote.jpg);
+        background-size: cover;
+        color: #fff;
+        position: relative;
+        text-align: center;
+}
+.quote::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgb( 0 0 0 / 75% );
+}
+.quote .container {
+        position: relative;
+}
+.quote q::before{
+                content: "\f10d";
+                font-family: "Font Awesome 5 Free";
+                font-weight: 700;
+}
+.quote q {
+        display: block;
+        font-size: 30px;
+        margin-bottom: 20px;
+}
+ /* *End quote */
