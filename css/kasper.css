@@ -83,6 +83,7 @@ ul {
 }
 .main-heading p {
         width: 550px;
+        max-width: 100%;
         margin: 0 auto 100px;
         line-height: 2;
         color: var(--section-color);
@@ -108,7 +109,7 @@ header .container::after {
                 height: 1px;
                 background-color: #a2a2a2;
                 bottom: 0;
-                width: calc( 100% - 30px);
+                width: calc(100% - 30px);
                 left: 15px;
 }
 header .logo img {
@@ -168,7 +169,7 @@ header nav ul li a:hover {
                 color: var(--main-color);
                 border-bottom: 1px solid var(--main-color);
 }
-header nav .form{
+header nav .form {
                 width:40px;
                 height: 30px;
                 position: relative;
@@ -190,11 +191,11 @@ header nav .form i {
  /** End header */
  /* *Start landing  */
 .landing {
-            min-height: 100vh;
-            background-image: url(../images/landing.jpg);
-            background-color: #1e3939;
-            background-size: cover;
-            position: relative;
+        min-height: 100vh;
+        background-image: url(../images/landing.jpg);
+        background-color: #1f2021;
+        background-size: cover;
+        position: relative;
 }
 .landing .overlay {
                 position: absolute;
@@ -238,7 +239,7 @@ header nav .form i {
                 margin-bottom: 20px;
 }
 .landing .text .content p {
-                font-size:14px;
+                font-size: 14px;
                 line-height: 2;
 }
 .landing .change-background {
@@ -274,11 +275,11 @@ header nav .form i {
                 -o-transform: translateX(-50px);
 }
 .landing .bullets li {
-            width: 20px;
-            height: 20px;
-            border: 1px solid white;
-            border-radius: 50%;
-            margin-right: 10px;
+        width: 20px;
+        height: 20px;
+        border: 1px solid white;
+        border-radius: 50%;
+        margin-right: 10px;
 }
 .landing .bullets  li.active {
         background-color: var(--main-color);
@@ -306,22 +307,22 @@ header nav .form i {
 }
 @media (max-width: 767px) {
         .services .srv-box {
-            display: flex;
-            flex-direction: column;
-            text-align: center;
-            margin-bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        margin-bottom: 40px;
 }
         .services .srv-box i {
-            margin: 0 auto 30px;
+        margin: 0 0 30px;
 }
 }
 .services .srv-box h3 {
-            margin-bottom: 30px;
-            color: var(--main-color);
+        margin-bottom: 30px;
+        color: var(--main-color);
 }
 .services .srv-box p {
                 line-height: 2;
-                color: var (--main-color);
+                color: var(var(--section-color));
 }
  /* *End services*/
  /* *Start Design */
@@ -351,7 +352,7 @@ header nav .form i {
         z-index: 2;
         flex: 1;
         }
-.design .image{
+.design .image {
         text-align: center;
         }
         @media (max-width: 767px) {
@@ -359,22 +360,22 @@ header nav .form i {
                         display: none;
                 }
         }
-.design .image img{
+.design .image img {
         position: relative;
-        bottom: -120px;
+        bottom: -150px;
         }
 .design .text {
         color:#fff;
         padding: 50px;
         background-color: var(--transparent-color);
         }
-.design .text h2{
+.design .text h2 {
         font-weight: normal;
         text-transform: uppercase;
         margin-bottom: 40px;
         }
 .design .text ul li {
-        padding: 15px 0 ;
+        padding: 15px 0;
 }
 .design .text ul li::before {
         font-family: "Font Awesome 5 Free";
@@ -430,7 +431,7 @@ header nav .form i {
                 flex-basis: 25%;
         }
 }
-.portfolio .image-container img {
+.portfolio .image-container .box img {
         max-width: 100%;
         transition: 0.3s;
         -webkit-transition: 0.3s;
@@ -602,7 +603,7 @@ flex-wrap: wrap;
 }
 
 @media (min-width: 992px) {
-        .our-skills .container>div {
+        .our-skills .container > div {
                 flex-basis: 45%;
         }
 }
@@ -967,7 +968,7 @@ color: var(--section-color);
 @media (max-width:767px) {
         .contact .content .info {
                 order: -1;
-                        text-align: center;
+                text-align: center;
         }
 }
 .contact .content .info h4 {
@@ -976,17 +977,17 @@ color: var(--section-color);
                         font-weight: 500;
                         margin-bottom: 30px;
 }
-.contact .content .info .phone{
+.contact .content .info .phone {
                         display: block;
                         margin-bottom: 10px;
                         color: var(--section-color);
 }
-.contact .content .info h4:nth-of-type(2){
+.contact .content .info h4:nth-of-type(2) {
         margin-top: 90px;
 }
-@media (max-width:767px) {
+@media (max-width: 767px) {
         .contact .content .info h4:nth-of-type(2) {
-                        margin-top: 30px;
+                margin-top: 30px;
         }
 }
 .contact .content .info address {
@@ -1024,7 +1025,7 @@ color: var(--section-color);
 .footer img{
                         margin-bottom: 20px;
 }
-.footer p:not(.copyright){
+.footer p:not(.copyright) {
                         text-transform: uppercase;
                         font-size: 22px;
                         padding: 20px;
@@ -1033,7 +1034,7 @@ color: var(--section-color);
                         margin: 20px auto;
 }
 .footer .social-icons i{
-                        padding: 10px 20px;
+                        padding: 10px 15px;
 }
 .footer .copyright {
                         margin-top: 60px;
